@@ -83,8 +83,9 @@ namespace PiersKarsenbarg.Nutanix
     /// {
     ///     var clusters = Nutanix.GetClusters.Invoke();
     /// 
-    ///     var clusterUuid = .Where(cluster =&gt; cluster.ServiceList[0] != "PRISM_CENTRAL").Select(cluster =&gt; 
-    ///     {
+    ///     var clusterUuid = .Where(cluster =&gt; {
+    ///         return cluster.ServiceList[0] != "PRISM_CENTRAL";
+    ///     }).Select(cluster =&gt; {
     ///         return cluster.Metadata?.Uuid;
     ///     }).ToList()[0];
     /// 

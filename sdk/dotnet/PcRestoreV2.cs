@@ -33,8 +33,9 @@ namespace PiersKarsenbarg.Nutanix
     /// 
     ///     var domainManagerExtId = cls.ClusterEntities[0].ExtId;
     /// 
-    ///     var clusterExtId = .Where(cluster =&gt; cluster.Config[0].ClusterFunction[0] != "PRISM_CENTRAL").Select(cluster =&gt; 
-    ///     {
+    ///     var clusterExtId = .Where(cluster =&gt; {
+    ///         return cluster.Config[0].ClusterFunction[0] != "PRISM_CENTRAL";
+    ///     }).Select(cluster =&gt; {
     ///         return cluster.ExtId;
     ///     }).ToList()[0];
     /// 

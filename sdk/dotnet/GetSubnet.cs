@@ -46,7 +46,7 @@ namespace PiersKarsenbarg.Nutanix
         ///   name = "example-subnet"
         ///   cluster_reference = {
         ///     "kind" = "cluster"
-        ///     "UUID" = data.nutanix_clusters.clusters.entities[0].metadata.uuid
+        ///     "UUID" = data.nutanix_clusters.clusters.entities[0].metadata["uuid"]
         ///   }
         ///   vlan_id            = 201
         ///   subnet_type        = "VLAN"
@@ -62,7 +62,7 @@ namespace PiersKarsenbarg.Nutanix
         ///   dhcp_domain_search_list      = ["nutanix.com", "calm.io"]
         /// }
         /// output "cluster" {
-        ///   value = data.nutanix_clusters.clusters.entities[0].metadata.uuid
+        ///   value = data.nutanix_clusters.clusters.entities[0].metadata["uuid"]
         /// }
         /// ```
         /// ```yaml
@@ -149,7 +149,7 @@ namespace PiersKarsenbarg.Nutanix
         ///   name = "example-subnet"
         ///   cluster_reference = {
         ///     "kind" = "cluster"
-        ///     "UUID" = data.nutanix_clusters.clusters.entities[0].metadata.uuid
+        ///     "UUID" = data.nutanix_clusters.clusters.entities[0].metadata["uuid"]
         ///   }
         ///   vlan_id            = 201
         ///   subnet_type        = "VLAN"
@@ -165,7 +165,7 @@ namespace PiersKarsenbarg.Nutanix
         ///   dhcp_domain_search_list      = ["nutanix.com", "calm.io"]
         /// }
         /// output "cluster" {
-        ///   value = data.nutanix_clusters.clusters.entities[0].metadata.uuid
+        ///   value = data.nutanix_clusters.clusters.entities[0].metadata["uuid"]
         /// }
         /// ```
         /// ```yaml
@@ -252,7 +252,7 @@ namespace PiersKarsenbarg.Nutanix
         ///   name = "example-subnet"
         ///   cluster_reference = {
         ///     "kind" = "cluster"
-        ///     "UUID" = data.nutanix_clusters.clusters.entities[0].metadata.uuid
+        ///     "UUID" = data.nutanix_clusters.clusters.entities[0].metadata["uuid"]
         ///   }
         ///   vlan_id            = 201
         ///   subnet_type        = "VLAN"
@@ -268,7 +268,7 @@ namespace PiersKarsenbarg.Nutanix
         ///   dhcp_domain_search_list      = ["nutanix.com", "calm.io"]
         /// }
         /// output "cluster" {
-        ///   value = data.nutanix_clusters.clusters.entities[0].metadata.uuid
+        ///   value = data.nutanix_clusters.clusters.entities[0].metadata["uuid"]
         /// }
         /// ```
         /// ```yaml
