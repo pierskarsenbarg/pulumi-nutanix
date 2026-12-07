@@ -41,14 +41,14 @@ namespace PiersKarsenbarg.Nutanix
         ///     create_before_destroy = true
         ///   }
         ///   name                 = "test-dou-%d"
-        ///   cluster_uuid         = data.nutanix_clusters.clusters.entities[0].metadata.uuid
+        ///   cluster_uuid         = data.nutanix_clusters.clusters.entities[0].metadata["uuid"]
         ///   num_vcpus_per_socket = 1
         ///   num_sockets          = 1
         ///   memory_size_mib      = 2048
         ///   power_state          = "ON"
         /// }
         /// output "cluster" {
-        ///   value = data.nutanix_clusters.clusters.entities[0].metadata.uuid
+        ///   value = data.nutanix_clusters.clusters.entities[0].metadata["uuid"]
         /// }
         /// ```
         /// ```yaml
@@ -111,14 +111,14 @@ namespace PiersKarsenbarg.Nutanix
         ///     create_before_destroy = true
         ///   }
         ///   name                 = "test-dou-%d"
-        ///   cluster_uuid         = data.nutanix_clusters.clusters.entities[0].metadata.uuid
+        ///   cluster_uuid         = data.nutanix_clusters.clusters.entities[0].metadata["uuid"]
         ///   num_vcpus_per_socket = 1
         ///   num_sockets          = 1
         ///   memory_size_mib      = 2048
         ///   power_state          = "ON"
         /// }
         /// output "cluster" {
-        ///   value = data.nutanix_clusters.clusters.entities[0].metadata.uuid
+        ///   value = data.nutanix_clusters.clusters.entities[0].metadata["uuid"]
         /// }
         /// ```
         /// ```yaml
@@ -181,14 +181,14 @@ namespace PiersKarsenbarg.Nutanix
         ///     create_before_destroy = true
         ///   }
         ///   name                 = "test-dou-%d"
-        ///   cluster_uuid         = data.nutanix_clusters.clusters.entities[0].metadata.uuid
+        ///   cluster_uuid         = data.nutanix_clusters.clusters.entities[0].metadata["uuid"]
         ///   num_vcpus_per_socket = 1
         ///   num_sockets          = 1
         ///   memory_size_mib      = 2048
         ///   power_state          = "ON"
         /// }
         /// output "cluster" {
-        ///   value = data.nutanix_clusters.clusters.entities[0].metadata.uuid
+        ///   value = data.nutanix_clusters.clusters.entities[0].metadata["uuid"]
         /// }
         /// ```
         /// ```yaml

@@ -39,8 +39,9 @@ namespace PiersKarsenbarg.Nutanix
     ///         Offset = 0,
     ///     });
     /// 
-    ///     var snapshotUuid = .Where(snapshot =&gt; snapshot.Name == "SNAPSHOT ACTION NAME").Select(snapshot =&gt; 
-    ///     {
+    ///     var snapshotUuid = .Where(snapshot =&gt; {
+    ///         return snapshot.Name == "SNAPSHOT ACTION NAME";
+    ///     }).Select(snapshot =&gt; {
     ///         return snapshot.Uuid;
     ///     }).ToList()[0];
     /// 

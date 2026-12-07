@@ -150,7 +150,7 @@ namespace PiersKarsenbarg.Nutanix
         ///         },
         ///         DefaultSubnetReference = new Nutanix.Inputs.ProjectDefaultSubnetReferenceArgs
         ///         {
-        ///             Uuid = subnet.Metadata.Apply(metadata =&gt; metadata.Uuid),
+        ///             Uuid = subnet.Metadata.Apply(metadata =&gt; metadata["uuid"]),
         ///         },
         ///         ApiVersion = "3.1",
         ///     });
@@ -268,7 +268,7 @@ namespace PiersKarsenbarg.Nutanix
         ///     value = "Staging"
         ///   }
         ///   default_subnet_reference {
-        ///     uuid = nutanix_subnet.subnet.metadata.uuid
+        ///     uuid = nutanix_subnet.subnet.metadata["uuid"]
         ///   }
         ///   api_version = "3.1"
         /// }
@@ -527,7 +527,7 @@ namespace PiersKarsenbarg.Nutanix
         ///         },
         ///         DefaultSubnetReference = new Nutanix.Inputs.ProjectDefaultSubnetReferenceArgs
         ///         {
-        ///             Uuid = subnet.Metadata.Apply(metadata =&gt; metadata.Uuid),
+        ///             Uuid = subnet.Metadata.Apply(metadata =&gt; metadata["uuid"]),
         ///         },
         ///         ApiVersion = "3.1",
         ///     });
@@ -645,7 +645,7 @@ namespace PiersKarsenbarg.Nutanix
         ///     value = "Staging"
         ///   }
         ///   default_subnet_reference {
-        ///     uuid = nutanix_subnet.subnet.metadata.uuid
+        ///     uuid = nutanix_subnet.subnet.metadata["uuid"]
         ///   }
         ///   api_version = "3.1"
         /// }
@@ -904,7 +904,7 @@ namespace PiersKarsenbarg.Nutanix
         ///         },
         ///         DefaultSubnetReference = new Nutanix.Inputs.ProjectDefaultSubnetReferenceArgs
         ///         {
-        ///             Uuid = subnet.Metadata.Apply(metadata =&gt; metadata.Uuid),
+        ///             Uuid = subnet.Metadata.Apply(metadata =&gt; metadata["uuid"]),
         ///         },
         ///         ApiVersion = "3.1",
         ///     });
@@ -1022,7 +1022,7 @@ namespace PiersKarsenbarg.Nutanix
         ///     value = "Staging"
         ///   }
         ///   default_subnet_reference {
-        ///     uuid = nutanix_subnet.subnet.metadata.uuid
+        ///     uuid = nutanix_subnet.subnet.metadata["uuid"]
         ///   }
         ///   api_version = "3.1"
         /// }
